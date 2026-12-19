@@ -11,3 +11,7 @@
 
 1. Запуск тестов: `php vendor/bin/phpunit tests/{FILE_NAME}` \
 Например: `php vendor/bin/phpunit tests/CalculateTotalTest.php`
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
